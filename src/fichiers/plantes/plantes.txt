@@ -1,0 +1,1 @@
+Plante { Nom = 'Blee', Couleur = 'black', État = EtatPlante{description='description pour blee black hhh', niveauHydratation=28, niveauNutrition=21, niveauSante=34}, Âge = 1 jours }

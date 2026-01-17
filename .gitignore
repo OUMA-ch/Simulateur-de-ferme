@@ -1,0 +1,13 @@
+# Ignorer les fichiers inutiles
+# Pour éviter d'ajouter des fichiers inutiles (comme les fichiers .class, les configurations d'IDE, etc.)
+
+# Fichiers compilés
+*.class
+
+# Paramètres des IDE
+/.idea/
+/*.iml
+/.vscode/
+
+# Autres fichiers inutiles
+*.log

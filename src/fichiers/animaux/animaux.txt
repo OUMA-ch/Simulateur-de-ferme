@@ -1,0 +1,1 @@
+Mouton { Nom = 'Baaaa333', Âge = 12 ans, Type de laine = 'Lourd', Poids = 45 kg }

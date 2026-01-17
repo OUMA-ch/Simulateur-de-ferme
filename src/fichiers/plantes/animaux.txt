@@ -1,0 +1,2 @@
+Plante { Nom = 'Bleee', Couleur = 'yellow', État = models.plantes.EtatPlante@378fd1ac, Âge = 1 jours }
+Plante { Nom = 'ble kik', Couleur = 'black', État = models.plantes.EtatPlante@b81eda8, Âge = 2 jours }
